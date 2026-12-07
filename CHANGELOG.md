@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.24.10](https://github.com/RockefellerArchiveCenter/rac_schemas/compare/v0.24.9...v0.24.10) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([cd60729](https://github.com/RockefellerArchiveCenter/rac_schemas/commit/cd607298bb48508a590f325f66db718150c68d92))
+* **deps:** Scheduled dependency updates ([9eccfc6](https://github.com/RockefellerArchiveCenter/rac_schemas/commit/9eccfc67b6b91d44d30c24aa47959fc018bc785e))
+
 ## [0.24.9](https://github.com/RockefellerArchiveCenter/rac_schemas/compare/v0.24.8...v0.24.9) (2026-11-02)
 
 
