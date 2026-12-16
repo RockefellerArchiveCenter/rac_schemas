@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.25.0](https://github.com/RockefellerArchiveCenter/rac_schemas/compare/v0.24.10...v0.25.0) (2026-12-16)
+
+
+### Features
+
+* adds new schema and tests for Issue Lab bags ([a77552f](https://github.com/RockefellerArchiveCenter/rac_schemas/commit/a77552fc3f5b92a1f3a73f107e8f5ce725aff0e3))
+* Adds new schema for Issue Lab bags ([6d7f888](https://github.com/RockefellerArchiveCenter/rac_schemas/commit/6d7f888df9218983291d9ab890c5e0af476dd248))
+
 ## [0.24.10](https://github.com/RockefellerArchiveCenter/rac_schemas/compare/v0.24.9...v0.24.10) (2026-12-07)
 
 
