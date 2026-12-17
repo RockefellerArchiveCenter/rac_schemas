@@ -12,7 +12,8 @@
 			"origin",
 			"rights_statements",
 			"archivesspace_identifier",
-			"report_id"],
+			"report_id",
+			"download_name"],
 		"properties": {
 			"identifier": {
 				"type": "string"
@@ -35,6 +36,10 @@
 				"minLength": 1
 			},
 			"report_id": {
+				"type": "string",
+				"minLength": 1
+			},
+			"download_name": {
 				"type": "string",
 				"minLength": 1
 			}
